@@ -1,6 +1,6 @@
 
 ## Nome/Propósito
-Oferecer a uma plataforma aos usuários para alugarem seus livros para pessoas que tenham interesse.
+Oferecer uma plataforma aos usuários para que aluguem seus livros à pessoas que tenham interesse.
    
 ## Business Case 
 
