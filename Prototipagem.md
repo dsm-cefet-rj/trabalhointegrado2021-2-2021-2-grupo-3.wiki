@@ -28,3 +28,4 @@ Total de casos: 12.
 - Tela Tela de Aluguel;
 - Tela de Devolução;
 - Tela de Revisão de informação;
+- Tela de Chat;
