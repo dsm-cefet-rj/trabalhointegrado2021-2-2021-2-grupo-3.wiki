@@ -21,6 +21,7 @@ Devido a pandemia do COVID-19, a vida financeira de muitos brasileiros foi a afe
 - Buscar livro;
 - mostrar tela de catálogo;
 - Filtro de Busca;
+- Lista de espera;
 
 Total de casos: 12.
 ## Telas a projetar em HTML
