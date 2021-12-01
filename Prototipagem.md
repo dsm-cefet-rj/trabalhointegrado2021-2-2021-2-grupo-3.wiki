@@ -23,7 +23,7 @@ Devido a pandemia do COVID-19, a vida financeira de muitos brasileiros foi a afe
 - Filtro de Busca;
 - Lista de espera;
 
-Total de casos: 12.
+Total de casos: 13.
 ## Telas a projetar em HTML
 - Tela principal;
 - Tela Tela de Aluguel;
