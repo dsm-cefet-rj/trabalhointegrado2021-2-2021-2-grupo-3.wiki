@@ -25,4 +25,4 @@ Total de casos: 11.
 - Tela principal;
 - Tela Tela de Aluguel;
 - Tela de Devolução;
-- Tela de Revisão de informações do livros passadas pelo dono;
+- Tela de Revisão de informação;
