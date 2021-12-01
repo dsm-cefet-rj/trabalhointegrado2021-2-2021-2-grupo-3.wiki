@@ -1,6 +1,6 @@
 
 ## Nome/Propósito
-Oferecer uma plataforma aos usuários para que aluguem seus livros à pessoas que tenham interesse.
+My Bookshelf - Oferecer uma plataforma aos usuários para que aluguem seus livros à pessoas que tenham interesse.
    
 ## Business Case 
 Devido a pandemia do COVID-19, a vida financeira de muitos brasileiros foi a afetada, por causa disso o número de pessoas que estão atras de uma renda extra aumentou e normalmente uma pessoa mantem um certo número de livros em casa que não lê mais, livros esses que tendem a ficar ocupando espaço em uma estante, prateleira, etc. Com a nossa plataforma, essas pessoas que querem ganhar um complemento na renda tem a possibilidade ofertarem seus livros que não usam mais para pessoas que precisam e não querem comprar um livro novo alugarem. O objetivo do My Bookshelf é ligar pessoas com livros parados com pessoas em busca de ler algo novo sem necessariamente ter que comprar, assim conseguindo economizar enquanto lê o que quer.
