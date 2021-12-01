@@ -3,6 +3,7 @@
 Oferecer uma plataforma aos usuários para que aluguem seus livros à pessoas que tenham interesse.
    
 ## Business Case 
+Devido a pandemia do COVID-19, a vida financeira de muitos brasileiros foi a afetada, por causa disto o número de pessoas que estão atras de uma renda extra aumentou e normalmente uma pessoa mantem um certo número de livros em casa que não ler mais, livros esses que tendem a ficar ocupando espaço em uma estante, prateleira e etc, com a nossa plataforma essas pessoas que querem ganhar um complemento na renda tem a possibilidade ofertarem seus livros que não usam mais para pessoas que precisam e não querem comprar um livro novo alugarem. 
 
 ## Processo de Negócio Principal
 
@@ -19,8 +20,9 @@ Oferecer uma plataforma aos usuários para que aluguem seus livros à pessoas qu
 - Revisão das informações do livro passadas pelo dono;
 - Buscar livro;
 - mostrar tela de catálogo;
+- Filtro de Busca;
 
-Total de casos: 11.
+Total de casos: 12.
 ## Telas a projetar em HTML
 - Tela principal;
 - Tela Tela de Aluguel;
