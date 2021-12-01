@@ -27,7 +27,7 @@ Devido a pandemia do COVID-19, a vida financeira de muitos brasileiros foi a afe
 Total de casos: 17.
 ## Telas a projetar em HTML
 - Tela principal;
-- Tela Tela de Aluguel;
-- Tela de Devolução;
+- Tela de Aluguel;
+- Tela de Cadastro de livro; 
 - Tela de Revisão de informação;
 - Tela de Chat;
