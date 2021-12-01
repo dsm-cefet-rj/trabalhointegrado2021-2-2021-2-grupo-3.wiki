@@ -11,7 +11,7 @@ Oferecer uma plataforma aos usuários para que aluguem seus livros à pessoas qu
  - Livro;
  - Aluguel;
  - Dono do livro;
- -
+ - Chat;
 
 ## Casos de uso
 - Livro (CRUD);
