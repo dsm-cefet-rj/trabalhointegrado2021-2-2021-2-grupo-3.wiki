@@ -11,13 +11,13 @@ Devido a pandemia do COVID-19, a vida financeira de muitos brasileiros foi a afe
 ## Entidades
  - Livro;
  - Aluguel;
- - Dono do livro;
+ - Proprietário do Livro;
  - Chat;
 
 ## Casos de uso
 - Livro (4 casos de uso Create, Read, Update e Delete);
 - Aluguel (4 casos de uso Create, Read, Update e Delete);
-- Dono do Livro (4 casos de uso Create, Read, Update e Delete);
+- Proprietário do Livro (4 casos de uso Create, Read, Update e Delete);
 - Revisão das informações do livro passadas pelo dono;
 - Buscar livro;
 - mostrar tela de catálogo;
