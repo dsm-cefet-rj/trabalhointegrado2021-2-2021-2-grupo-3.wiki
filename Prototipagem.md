@@ -5,15 +5,17 @@
 
 ## Processo de Negócio Principal
 
+
 ## Entidades
  - Livro;
  - Aluguel;
- - Devolução;
+ - Dono do livro;
  -
 
 ## Casos de uso
 - Livro (CRUD);
 - Aluguel (CRUD);
+- 
 
 Total de casos: 8.
 ## Telas a projetar em HTML
