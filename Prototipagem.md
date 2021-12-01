@@ -17,13 +17,14 @@ Devido a pandemia do COVID-19, a vida financeira de muitos brasileiros foi a afe
 ## Casos de uso
 - Livro (4 casos de uso Create, Read, Update e Delete);
 - Aluguel (4 casos de uso Create, Read, Update e Delete);
+- Dono do Livro (4 casos de uso Create, Read, Update e Delete);
 - Revisão das informações do livro passadas pelo dono;
 - Buscar livro;
 - mostrar tela de catálogo;
 - Filtro de Busca;
 - Lista de espera;
 
-Total de casos: 13.
+Total de casos: 17.
 ## Telas a projetar em HTML
 - Tela principal;
 - Tela Tela de Aluguel;
