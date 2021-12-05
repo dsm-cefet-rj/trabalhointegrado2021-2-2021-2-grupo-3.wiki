@@ -53,10 +53,12 @@ Requisição de Cadastro de Livro | X
 6. Read Livro   
 7. Update Livro  
 8. Delete Livro 
-9. Create Aluguel  
-10. Read Aluguel  
-11. Update Aluguel 
-12. Delete Aluguel   
+9. Requisição de Cadastro de Livro
+10. Revisão de informações
+11. Create Aluguel  
+12. Read Aluguel  
+13. Update Aluguel 
+14. Delete Aluguel   
 1. Create Chat   
 1. Read Chat    
 1. Update Chat  
@@ -65,5 +67,5 @@ Requisição de Cadastro de Livro | X
 1. Mostrar Catalago
 1. Filtro de Busca 
 1. Lista de espera 
-1. Revisão de informações 
-1. Requisição de Cadastro de Livro 
+ 
+ 
