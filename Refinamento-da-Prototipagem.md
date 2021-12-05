@@ -20,8 +20,8 @@ Delete Chat  | | | | D
 
 ## Matriz Perfil x Funcionalidade
 Funcionalidades/Perfil | Anunciante | Usuário | Administrador 
------------------------|:------------:|:---------:|:---------------:
-Create Livro | X | 
+-----------------------|:----------:|:-------:|:-------------:
+Create Livro | | | X
 Read Livro   | X | X | X
 Update Livro |  | | X 
 Delete Livro | X | | X
