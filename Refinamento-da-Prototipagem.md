@@ -34,9 +34,9 @@ Read Proprietário  | | | X
 Update Proprietário| X |  | X
 Delete Proprietário| X |  | X  
 Create Chat  | | X | 
-Read Chat    | X | 
+Read Chat    | X | X
 Update Chat  | X | X
-Delete Chat  | X | X | X 
+Delete Chat  | X | X  
 Buscar Livro | X | X | X 
 Mostrar Catalago| X | X | X
 Filtro de Busca | X | X | X
