@@ -23,7 +23,7 @@ Funcionalidades/Perfil | Anunciante | Usuário | Administrador
 -----------------------|:------------:|:---------:|:---------------:
 Create Livro | X | 
 Read Livro   | X | X | X
-Update Livro | X | 
+Update Livro |  | | X 
 Delete Livro | X | | X
 Create Aluguel| X |  
 Read Aluguel  | X | X | X
