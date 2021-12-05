@@ -3,7 +3,7 @@ Funcionalidades/Entidades | Livro | Aluguel | Proprietário | Chat
 --------------------------|-------|---------|--------------|------
 Create Livro | C |
 Read Livro   | R |
-update Livro | U | 
+Update Livro | U | 
 Delete Livro | D |
 Create Chat  | | | | C
 Read Chat    | | | | R
