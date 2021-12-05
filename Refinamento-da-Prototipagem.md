@@ -42,8 +42,8 @@ Create Chat  | |
 Read Chat    | | 
 Update Chat  | | 
 Delete Chat  | | 
-Buscar Livro | | 
-Mostrar Catalago|  | 
-Filtro de Busca |  | 
-Lista de espera |  | 
-Revisão de informações| | 
+Buscar Livro | X | X | X 
+Mostrar Catalago| X | X | X
+Filtro de Busca | X | X | X
+Lista de espera | X | X | X
+Revisão de informações| | | X
