@@ -12,5 +12,5 @@ Update Chat  | | | | U
 
 
 ## Matriz Perfil x Funcionalidade
-Funcionalidades/Perfil | anunciante | Usuário | Administrador 
+Funcionalidades/Perfil | Anunciante | Usuário | Administrador 
 -----------------------|------------|---------|---------------
