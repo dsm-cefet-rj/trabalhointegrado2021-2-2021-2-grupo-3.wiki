@@ -18,9 +18,9 @@ Read Chat    | | | | R
 Update Chat  | | | | U
 Delete Chat  | | | | D
 Buscar Livro | | | | 
-Mostra Catalago| | | | 
-
-
+Mostrar Catalago| | | | 
+Filtro de Busca | | | | 
+Lista de espera | | | | 
 
 ## Matriz Perfil x Funcionalidade
 Funcionalidades/Perfil | Anunciante | Usuário | Administrador 
