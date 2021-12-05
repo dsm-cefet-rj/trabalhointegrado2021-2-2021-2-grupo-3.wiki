@@ -33,10 +33,10 @@ Create Proprietário| | X
 Read Proprietário  | | | X  
 Update Proprietário| X |  | X
 Delete Proprietário| X |  | X  
-Create Chat  | | 
-Read Chat    | | 
-Update Chat  | | 
-Delete Chat  | | 
+Create Chat  | | X | 
+Read Chat    | X | 
+Update Chat  | X | X
+Delete Chat  | X | X | X 
 Buscar Livro | X | X | X 
 Mostrar Catalago| X | X | X
 Filtro de Busca | X | X | X
