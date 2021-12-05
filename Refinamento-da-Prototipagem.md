@@ -43,3 +43,5 @@ Filtro de Busca | X | X | X
 Lista de espera | X | X | X
 Revisão de informações| | | X
 Requisição de Cadastro de Livro | X
+
+## Priorização dos Requisitos
