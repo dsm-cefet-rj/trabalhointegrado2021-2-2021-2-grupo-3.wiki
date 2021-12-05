@@ -20,7 +20,7 @@ Primeiro o proprietário do livro cadastra os livros que ele pretende colocar pa
 - Proprietário do Livro (4 casos de uso Create, Read, Update e Delete);
 - Revisão das informações do livro passadas pelo dono;
 - Buscar livro;
-- mostrar tela de catálogo;
+- Mostrar tela de catálogo;
 - Filtro de Busca;
 - Lista de espera;
 
