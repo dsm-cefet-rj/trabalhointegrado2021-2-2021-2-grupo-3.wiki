@@ -24,7 +24,7 @@ Funcionalidades/Perfil | Anunciante | Usuário | Administrador
 Create Livro | | | X
 Read Livro   | X | X | X
 Update Livro |  | | X 
-Delete Livro | X | | X
+Delete Livro | | | X
 Create Aluguel| X |  
 Read Aluguel  | X | X | X
 Update Aluguel| X | 
