@@ -30,7 +30,7 @@ Read Aluguel  | X | X | X
 Update Aluguel| X | 
 Delete Aluguel| X | | X   
 Create Proprietário| | X
-Read Proprietário  | | | X  
+Read Proprietário  | X | X | X  
 Update Proprietário| X |  | X
 Delete Proprietário| X |  | X  
 Create Chat  | | X | 
