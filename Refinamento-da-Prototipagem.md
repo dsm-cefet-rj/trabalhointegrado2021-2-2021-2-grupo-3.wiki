@@ -36,7 +36,7 @@ Delete Proprietário| X |  | X
 Create Chat  | | X | 
 Read Chat    | X | X
 Update Chat  | X | X
-Delete Chat  | X | X  
+Delete Chat  | | | X  
 Buscar Livro | X | X | X 
 Mostrar Catalago| X | X | X
 Filtro de Busca | X | X | X
