@@ -16,12 +16,7 @@ Delete Proprietário| | | D |
 Create Chat  | | | | C
 Read Chat    | | | | R
 Update Chat  | | | | U
-Delete Chat  | | | | D
-Buscar Livro | R |  | | 
-Mostrar Catalago| R | |  | 
-Filtro de Busca | R | | R | 
-Lista de espera | R | | R | 
-Revisão de informações| R | | R| 
+Delete Chat  | | | | D 
 
 ## Matriz Perfil x Funcionalidade
 Funcionalidades/Perfil | Anunciante | Usuário | Administrador 
