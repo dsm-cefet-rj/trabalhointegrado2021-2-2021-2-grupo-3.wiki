@@ -21,6 +21,7 @@ Buscar Livro | R |  | |
 Mostrar Catalago| R | |  | 
 Filtro de Busca | R | | R | 
 Lista de espera | R | | R | 
+Revisão de informações| R | | R| 
 
 ## Matriz Perfil x Funcionalidade
 Funcionalidades/Perfil | Anunciante | Usuário | Administrador 
