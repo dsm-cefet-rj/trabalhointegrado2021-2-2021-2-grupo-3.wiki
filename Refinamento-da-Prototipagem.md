@@ -26,3 +26,24 @@ Revisão de informações| R | | R|
 ## Matriz Perfil x Funcionalidade
 Funcionalidades/Perfil | Anunciante | Usuário | Administrador 
 -----------------------|------------|---------|---------------
+Create Livro | |
+Read Livro   | |
+Update Livro | | 
+Delete Livro |  |
+Create Aluguel| |  
+Read Aluguel  | |  
+Update Aluguel| | 
+Delete Aluguel| |   
+Create Proprietário| | 
+Read Proprietário  | | 
+Update Proprietário| | 
+Delete Proprietário| |     
+Create Chat  | | 
+Read Chat    | | 
+Update Chat  | | 
+Delete Chat  | | 
+Buscar Livro | | 
+Mostrar Catalago|  | 
+Filtro de Busca |  | 
+Lista de espera |  | 
+Revisão de informações| | 
