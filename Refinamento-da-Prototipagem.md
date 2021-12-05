@@ -16,6 +16,9 @@ Delete Proprietário| | | D |
 Create Chat  | | | | C
 Read Chat    | | | | R
 Update Chat  | | | | U
+Delete Chat  | | | | D
+Buscar Livro | | | | 
+Mostra Catalago| | | | 
 
 
 
