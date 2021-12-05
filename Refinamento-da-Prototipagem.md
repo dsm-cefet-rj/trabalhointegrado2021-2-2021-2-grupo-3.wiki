@@ -45,25 +45,25 @@ Revisão de informações| | | X
 Requisição de Cadastro de Livro | X
 
 ## Priorização dos Requisitos
-1.Create Proprietário
-2.Read Proprietário   
-3.Update Proprietário
-4.Delete Proprietário
-5.Create Livro 
-6.Read Livro   
-7.Update Livro  
-8.Delete Livro 
-9.Create Aluguel  
-10.Read Aluguel  
-11.Update Aluguel 
-12.Delete Aluguel   
-Create Chat   
-Read Chat    
-Update Chat  
-Delete Chat    
-Buscar Livro  
-Mostrar Catalago
-Filtro de Busca 
-Lista de espera 
-Revisão de informações 
-Requisição de Cadastro de Livro 
+1. Create Proprietário
+2. Read Proprietário   
+3. Update Proprietário
+4. Delete Proprietário
+5. Create Livro 
+6. Read Livro   
+7. Update Livro  
+8. Delete Livro 
+9. Create Aluguel  
+10. Read Aluguel  
+11. Update Aluguel 
+12. Delete Aluguel   
+1. Create Chat   
+1. Read Chat    
+1. Update Chat  
+1. Delete Chat    
+1. Buscar Livro  
+1. Mostrar Catalago
+1. Filtro de Busca 
+1. Lista de espera 
+1. Revisão de informações 
+1. Requisição de Cadastro de Livro 
