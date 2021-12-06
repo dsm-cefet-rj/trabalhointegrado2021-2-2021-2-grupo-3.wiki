@@ -1,71 +1,70 @@
 ## Matriz CRUD
 Funcionalidades/Entidades | Livro | Aluguel | Proprietário | Chat
 --------------------------|-------|---------|--------------|------
-Create Livro | C |
-Read Livro   | R |
-Update Livro | U | 
-Delete Livro | D |
-Create Aluguel| | C | | 
-Read Aluguel  | | R | | 
-Update Aluguel| | U | |
-Delete Aluguel| | D | |  
-Create Proprietário| | | C |
-Read Proprietário  | | | R |
-Update Proprietário| | | U |
-Delete Proprietário| | | D |    
-Create Chat  | | | | C
-Read Chat    | | | | R
-Update Chat  | | | | U
-Delete Chat  | | | | D 
+Criar Livro | C |
+Ler Livro   | R |
+Atualizar Livro | U | 
+Deletar Livro | D |
+Criar Aluguel| | C | | 
+Ler Aluguel  | | R | | 
+Atualizar Aluguel| | U | |
+Deletar Aluguel| | D | |  
+Criar Proprietário| | | C |
+Ler Proprietário  | | | R |
+Atualizar Proprietário| | | U |
+Deletar Proprietário| | | D |    
+Criar Chat  | | | | C
+Ler Chat    | | | | R
+Atualizar Chat  | | | | U
+Deletar Chat  | | | | D 
 
 ## Matriz Perfil x Funcionalidade
 Funcionalidades/Perfil | Anunciante | Usuário | Administrador 
 -----------------------|:----------:|:-------:|:-------------:
-Create Livro | | | X
-Read Livro   | X | X | X
-Update Livro |  | | X 
-Delete Livro | | | X
-Create Aluguel| X |  
-Read Aluguel  | X | X | X
-Update Aluguel| X | 
-Delete Aluguel| X | | X   
-Create Proprietário| | X
-Read Proprietário  | X | X | X  
-Update Proprietário| X |  | X
-Delete Proprietário| X |  | X  
-Create Chat  | | X | 
-Read Chat    | X | X
-Update Chat  | X | X
-Delete Chat  | | | X  
+Criar Livro | | | X
+Ler Livro   | X | X | X
+Atualizar Livro |  | | X 
+Deletar Livro | | | X
+Criar Aluguel| X |  
+Ler Aluguel  | X | X | X
+Atualizar Aluguel| X | 
+Deletar Aluguel| X | | X   
+Criar Proprietário| | X
+Ler Proprietário  | X | X | X  
+Atualizar Proprietário| X |  | X
+Deletar Proprietário| X |  | X  
+Criar Chat  | | X | 
+Ler Chat    | X | X
+Atualizar Chat  | X | X
+Deletar Chat  | | | X  
 Buscar Livro | X | X | X 
-Mostrar Catalago| X | X | X
+Mostrar Catálogo| X | X | X
 Filtro de Busca | X | X | X
 Lista de espera | X | X | X
 Revisão de informações| | | X
 Requisição de Cadastro de Livro | X
 
 ## Priorização dos Requisitos
-1. Create Proprietário
-2. Read Proprietário   
-3. Update Proprietário
-4. Delete Proprietário
-5. Create Livro 
-6. Read Livro   
-7. Update Livro  
-8. Delete Livro 
+1. Criar Proprietário
+2. Ler Proprietário   
+3. Atualizar Proprietário
+4. Deletar Proprietário
+5. Criar Livro 
+6. Ler Livro   
+7. Atualizar Livro  
+8. Deletar Livro 
 9. Requisição de Cadastro de Livro
 10. Revisão de informações
-11. Create Aluguel  
-12. Read Aluguel  
-13. Update Aluguel 
-14. Delete Aluguel   
-1. Create Chat   
-1. Read Chat    
-1. Update Chat  
-1. Delete Chat    
+11. Criar Aluguel  
+12. Ler Aluguel  
+13. Atualizar Aluguel 
+14. Deletar Aluguel   
+1. Criar Chat   
+1. Ler Chat    
+1. Atualizar Chat  
+1. Deletar Chat    
 1. Buscar Livro  
-1. Mostrar Catalago
+1. Mostrar Catálogo
 1. Filtro de Busca 
 1. Lista de espera 
- 
  
