@@ -25,46 +25,52 @@ Criar Livro | | | X
 Ler Livro   | X | X | X
 Atualizar Livro |  | | X 
 Deletar Livro | | | X
-Criar Aluguel| X |  
+Criar Aluguel| X |  | X
 Ler Aluguel  | X | X | X
-Atualizar Aluguel| X | 
+Atualizar Aluguel| X | | X
 Deletar Aluguel| X | | X   
-Criar Proprietário| | X
+Criar Proprietário| | X | X
 Ler Proprietário  | X | X | X  
 Atualizar Proprietário| X |  | X
 Deletar Proprietário| X |  | X  
-Criar Chat  | | X | 
-Ler Chat    | X | X
-Atualizar Chat  | X | X
+Criar Chat  | | X |  X
+Ler Chat    | X | X | X
+Atualizar Chat  | X | X | X
 Deletar Chat  | | | X  
 Buscar Livro | X | X | X 
 Mostrar Catálogo| X | X | X
 Filtro de Busca | X | X | X
 Lista de espera | X | X | X
 Revisão de informações| | | X
-Requisição de Cadastro de Livro | X
+Requisição de Cadastro de Livro | X | | X
 
 ## Priorização dos Requisitos
-1. Criar Proprietário
-2. Ler Proprietário   
-3. Atualizar Proprietário
-4. Deletar Proprietário
-5. Criar Livro 
-6. Ler Livro   
-7. Atualizar Livro  
-8. Deletar Livro 
-9. Requisição de Cadastro de Livro
-10. Revisão de informações
-11. Criar Aluguel  
-12. Ler Aluguel  
-13. Atualizar Aluguel 
-14. Deletar Aluguel   
-1. Criar Chat   
-1. Ler Chat    
-1. Atualizar Chat  
-1. Deletar Chat    
-1. Buscar Livro  
-1. Mostrar Catálogo
-1. Filtro de Busca 
-1. Lista de espera 
+1. Criar Aluguel  
+2. Ler Aluguel  
+3. Atualizar Aluguel 
+4. Deletar Aluguel 
+5. Criar Chat   
+6. Ler Chat    
+7. Atualizar Chat  
+8. Deletar Chat 
+9. Criar Proprietário
+10. Ler Proprietário   
+11. Atualizar Proprietário
+12. Deletar Proprietário
+13. Criar Livro 
+14. Ler Livro   
+15. Atualizar Livro  
+16. Deletar Livro 
+17. Requisição de Cadastro de Livro
+18. Revisão de informações
+19. Buscar Livro
+20. Mostrar Catálogo
+21. Filtro de Busca
+22. Lista de espera
+
+## Responsáveis pelas entidades:  
+Proprietário - João Victor  
+Chat - Luis Henrique  
+Aluguel - Felipe Felix  
+Livro - Nicholas  
  
