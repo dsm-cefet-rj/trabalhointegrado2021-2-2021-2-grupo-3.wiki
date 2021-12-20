@@ -1,4 +1,4 @@
-# Business Case feito por Arthur Duarte e José Paulo Macedo
+# Business Case
 ### Valor presente líquido:
 | PERÍODO | RECEITA | DESPESA |
 | ------------------- | ------------------- | ------------------- |
