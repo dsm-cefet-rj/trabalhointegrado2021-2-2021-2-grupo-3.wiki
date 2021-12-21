@@ -28,9 +28,9 @@
 | 23 |  8435 |  3440 |
 
 Calculo do ticket médio: 
-- R$20 livro normal + 70% taxa 
-- R$150 livro raro + taxa 20%
-- R$250 pacote de livro + taxa 10%
+- R$20 livro normal + 70% participação
+- R$150 livro raro + 20% participação 
+- R$250 pacote de livro + 10% participação
 
 O calculo da receita foi feito baseado no ticket médio de 69 reais x o número vendido + a propaganda. 
 
