@@ -27,11 +27,18 @@
 | 22 |  7400 |  3440 |
 | 23 |  8435 |  3440 |
 
+Calculo do ticket médio: 
+- R$20 livro normal + 70% taxa 
+- R$150 livro raro + taxa 20%
+- R$250 pacote de livro + taxa 10%
+
 O calculo da receita foi feito baseado no ticket médio de 69 reais x o número vendido + a propaganda. 
 E o cálculo das despesas baseou-se em 
 - Hospedagem 40 reais
 - Funcionários:  (pensamos na possibilidade de colocar apenas 1 desenvolver para diminuir as despesas)2 Desenvolvedores 1900 reais, Gerente administrativo 1000 reais. = 2900/mês
 - Publicidade: 200 reais nos 3 primeiros meses. Depois aumentar gradativamente conforme as vendas.
+
+Custo de Aquisição do Cliente: (despesa/numero de clientes) 89727,034/1356
 
 ### Período de retorno:
 A partir do mês 18, o projeto já vira e começa a pagar as contas e dar lucro.
