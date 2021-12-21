@@ -39,7 +39,9 @@ E o cálculo das despesas baseou-se em:
 - Funcionários:  (pensamos na possibilidade de colocar apenas 1 desenvolver para diminuir as despesas)2 Desenvolvedores 1900 reais, Gerente administrativo 1000 reais. = 2900/mês
 - Publicidade: 200 reais nos 3 primeiros meses. Depois aumentar gradativamente conforme as vendas.
 
-Custo de Aquisição do Cliente: (despesa/numero de clientes) 89727,034/1356
+Custo de Aquisição do Cliente: (despesa/numero de clientes) 89727,034/1356 = 66,17038.
+
+Life-time value: (ticket medio * compras por ano * duração em anos) 69 * 6 * 2 = 828
 
 ### Período de retorno:
 A partir do mês 18, o projeto já vira e começa a pagar as contas e dar lucro.
