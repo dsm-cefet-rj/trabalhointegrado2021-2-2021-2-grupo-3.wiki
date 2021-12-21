@@ -33,7 +33,8 @@ Calculo do ticket médio:
 - R$250 pacote de livro + taxa 10%
 
 O calculo da receita foi feito baseado no ticket médio de 69 reais x o número vendido + a propaganda. 
-E o cálculo das despesas baseou-se em 
+
+E o cálculo das despesas baseou-se em:
 - Hospedagem 40 reais
 - Funcionários:  (pensamos na possibilidade de colocar apenas 1 desenvolver para diminuir as despesas)2 Desenvolvedores 1900 reais, Gerente administrativo 1000 reais. = 2900/mês
 - Publicidade: 200 reais nos 3 primeiros meses. Depois aumentar gradativamente conforme as vendas.
