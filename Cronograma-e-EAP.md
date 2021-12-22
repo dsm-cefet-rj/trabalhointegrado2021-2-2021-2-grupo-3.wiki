@@ -1,1 +1,1 @@
-[[https://github.com/arthurdpcm/gerenciaCefet/blob/main/.pdf|alt=cronograma]]
+[[https://github.com/arthurdpcm/gerenciaCefet/blob/main/Cronograma-Gerencia.pdf|alt=cronograma]]
