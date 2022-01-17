@@ -17,7 +17,7 @@ Erros encontrados durante essas etapas podem causar, tanto custos internos, refe
 Trabalharemos com o nível de controle de qualidade em que examinaremos e corrigiremos o processo em caso de haver algum defeito em alguma entrega (garantia de qualidade). Para isto será usado o diagrama de causa-efeito (espinha de peixe), para que possamos organizar e visualizar melhor informações acerca das possíveis causas de algum problema.
 Além disso uma bateria de testes em cada funcionalidade deverá ser realizada antes e depois de cada entrega. O objetivo é detectar possíveis falhas o mais cedo possível e garantir que a integridade do software seja mantida no decorrer de suas atualizações.
 Mais do que garantir que funcione, os testes também deverão checar se as metas de qualidade estão sendo atingidas.
-Assim como será revisado em certos períodos de tempo, através do Gráfico sequencial, para diminuir ao máximo a quantidade de erros entrados.
+Assim como será revisado em certos períodos de tempo, através do Gráfico sequencial, para diminuir ao máximo a quantidade de erros encontrados.
 
 # Ferramentas 
 * Software de versionamento de código (GitHub)
