@@ -10,7 +10,7 @@ A fim de garantir a qualidade do produto, o projeto seguirá padrões como uso d
 Durante o desenvolvimento do projeto, as entregas serão divididas em tarefas, que deverão ser divididas em tarefas menores sempre que possível. Essas tarefas serão divididas entre os desenvolvedores para que as façam e as entreguem. Esse processo de delegação e entrega das tarefas será feito pelo GitHub.
 
 # Metas de qualidade 
-A meta de qualidade do projeto é, concluir as etapas do aluguel de algum determinado livro com o menor índice de erro durantes a transição dessas etapas(o cadastro do cliente, como a seleção do livro e o método de pagamento).
+A principal meta de qualidade do projeto é, concluir as etapas do aluguel de algum determinado livro com o menor índice de erro durante a transição dessas etapas(o cadastro do cliente, como a seleção do livro e o método de pagamento).
 Erros encontrados durante essas etapas podem causar, tanto custos internos, referentes ao recursos que deverão ser alocados para corrigir o erro quanto custos mais externos como a perda de clientes.
 
 # Testes 
