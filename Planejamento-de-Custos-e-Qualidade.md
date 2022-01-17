@@ -20,7 +20,7 @@ Mais do que garantir que funcione, os testes também deverão checar se as metas
 Assim como será revisado em certos períodos de tempo, através do Gráfico sequencial, para diminuir ao máximo a quantidade de erros entrados.
 
 # Ferramentas 
-•Software de versionamento de código (GitHub)
-•Garantia de qualidade (Diagrama de causa-efeito)
-•Plataforma de Comunicação (Microsoft Teams)
-•Ciclo de Testes(Gráfico sequencial)
+•* Software de versionamento de código (GitHub)
+•* Garantia de qualidade (Diagrama de causa-efeito)
+•* Plataforma de Comunicação (Microsoft Teams)
+•* Ciclo de Testes(Gráfico sequencial)
