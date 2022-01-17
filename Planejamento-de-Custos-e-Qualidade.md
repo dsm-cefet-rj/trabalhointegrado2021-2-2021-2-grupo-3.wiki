@@ -3,7 +3,7 @@ Na estimativa de custos foi utilizada uma técnica analisando todo o cronograma 
 ## Quadro de orçamento
 [[https://github.com/arthurdpcm/gerenciaCefet/blob/main/Planejamento%20de%20Custo.png|alt=orcamento de custo]]
 
-#Plano de Qualidade
+# Plano de Qualidade
 
 #Padrões 
 A fim de garantir a qualidade do produto, o projeto seguirá padrões como uso de boas práticas de programação, o que facilitará a manutenção dos códigos, bem como a compreensão do mesmo, além de reduzir as chances de ocorrência de erros.
