@@ -7,4 +7,4 @@
 [[https://github.com/arthurdpcm/gerenciaCefet/blob/main/Print3_Cronograma.png|alt=cronograma]]
 
 ***
-[[https://github.com/arthurdpcm/gerenciaCefet/blob/main/WhatsApp%20Image%202021-12-27%20at%2014.42.48.jpeg|alt=eap]]
+[[https://github.com/arthurdpcm/gerenciaCefet/blob/main/EAP.jpeg|alt=eap]]
