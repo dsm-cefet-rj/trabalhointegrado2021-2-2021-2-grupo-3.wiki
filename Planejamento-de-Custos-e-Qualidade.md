@@ -16,7 +16,7 @@ Erros encontrados durante essas etapas podem causar, tanto custos internos, refe
 # Testes 
 * Escrever código: escrever as partes separadamente;
 * Implementar código: sincronizar as partes ao repositório;
-* Realizar testes: para ver se funciona;
+* Realizar testes;
 * Se houver erros, eles são identificados e corrigidos para que se possa voltar ao ciclo de implementação;
 * Verificar se o código atende aos requisitos da fase do projeto;
 * Se não atender, os requisitos do projeto são revisados e o código é refeito para que se possa voltar ao ciclo de implementação;
