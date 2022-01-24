@@ -20,7 +20,7 @@ Erros encontrados durante essas etapas podem causar, tanto custos internos, refe
 * Se houver erros, eles são identificados e corrigidos para que se possa voltar ao ciclo de implementação;
 * Verificar se o código atende aos requisitos da fase do projeto;
 * Se não atender, os requisitos do projeto são revisados e o código é refeito para que se possa voltar ao ciclo de implementação;
-* Se ambas as condições forem satisfeitas, a fase termina e a próxima é iniciada.
+* Se as condições forem satisfatórias, a fase termina.
 
 
 # Ferramentas 
