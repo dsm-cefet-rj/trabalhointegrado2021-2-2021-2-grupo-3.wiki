@@ -14,10 +14,16 @@ A principal meta de qualidade do projeto é, concluir as etapas do aluguel de al
 Erros encontrados durante essas etapas podem causar, tanto custos internos, referentes ao recursos que deverão ser alocados para corrigir o erro quanto custos mais externos como a perda de clientes.
 
 # Testes 
-Trabalharemos com o nível de controle de qualidade em que examinaremos e corrigiremos o processo em caso de haver algum defeito em alguma entrega (garantia de qualidade). Para isto será usado o diagrama de causa-efeito (espinha de peixe), para que possamos organizar e visualizar melhor informações acerca das possíveis causas de algum problema.
-Além disso uma bateria de testes em cada funcionalidade deverá ser realizada antes e depois de cada entrega. O objetivo é detectar possíveis falhas o mais cedo possível e garantir que a integridade do software seja mantida no decorrer de suas atualizações.
-Mais do que garantir que funcione, os testes também deverão checar se as metas de qualidade estão sendo atingidas.
-Assim como será revisado em certos períodos de tempo, através do Gráfico sequencial, para diminuir ao máximo a quantidade de erros encontrados.
+* Escrever código: escrever as partes separadamente;
+* Implementar código: sincronizar as partes ao repositório;
+    Realizar testes: para ver se funciona;
+
+* 3.1 Se houver erros, eles são identificados e corrigidos, e o ciclo volta à parte de implementação;
+*  Verificar se o código atende aos requisitos da fase do projeto;
+*  4.1 Se não atender, os requisitos do projeto são revisados e o código é refeito, o ciclo volta à parte de escrita;
+
+* Se ambas as condições forem satisfeitas, a fase termina e a próxima é iniciada.
+
 
 # Ferramentas 
 * Software de versionamento de código (GitHub)
