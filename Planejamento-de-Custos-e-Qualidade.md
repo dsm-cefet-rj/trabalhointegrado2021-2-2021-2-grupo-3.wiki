@@ -18,9 +18,9 @@ Erros encontrados durante essas etapas podem causar, tanto custos internos, refe
 * Implementar código: sincronizar as partes ao repositório;
     Realizar testes: para ver se funciona;
 
-* 3.1 Se houver erros, eles são identificados e corrigidos, e o ciclo volta à parte de implementação;
+* Se houver erros, eles são identificados e corrigidos, e o ciclo volta à parte de implementação;
 *  Verificar se o código atende aos requisitos da fase do projeto;
-*  4.1 Se não atender, os requisitos do projeto são revisados e o código é refeito, o ciclo volta à parte de escrita;
+* Se não atender, os requisitos do projeto são revisados e o código é refeito, o ciclo volta à parte de escrita;
 
 * Se ambas as condições forem satisfeitas, a fase termina e a próxima é iniciada.
 
@@ -29,4 +29,3 @@ Erros encontrados durante essas etapas podem causar, tanto custos internos, refe
 * Software de versionamento de código (GitHub)
 * Garantia de qualidade (Diagrama de causa-efeito)
 * Plataforma de Comunicação (Microsoft Teams)
-* Ciclo de Testes(Gráfico sequencial)
