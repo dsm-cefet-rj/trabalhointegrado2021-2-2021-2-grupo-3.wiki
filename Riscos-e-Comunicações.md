@@ -1,4 +1,4 @@
-# Comunicação 
+# Plano de Comunicação 
 
  * Os desenvolvedores utilizarão a plataforma Microsoft Teams para realizar reuniões semanais, para discutir sobre o andamento do projeto e o planejamento do projeto.
   *   Terão reuniões semanais na qual vai acontecer um resumo sobre a entrega da semana do projeto e o recebimento de um feedback.
