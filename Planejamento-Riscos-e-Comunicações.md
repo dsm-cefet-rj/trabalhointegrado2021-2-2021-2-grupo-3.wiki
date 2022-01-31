@@ -8,3 +8,11 @@
 
 ## Classificação dos riscos
 
+[[https://github.com/arthurdpcm/gerenciaCefet/blob/main/classificacaoRiscos.png|alt=orcamento de custo]]
+``
+[[https://github.com/arthurdpcm/gerenciaCefet/blob/main/classificacaoRiscos2.png|alt=orcamento de custo]]
+
+## Análise dos Riscos
+
+[[https://github.com/arthurdpcm/gerenciaCefet/blob/main/analiseRiscos.png|alt=orcamento de custo]]
+
