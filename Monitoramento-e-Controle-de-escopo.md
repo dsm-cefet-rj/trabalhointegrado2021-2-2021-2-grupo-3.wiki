@@ -1,4 +1,14 @@
 # Status Report
+Project Managers:
+* Arthur Duarte
+* José Paulo Macedo
+* Simão Gabriel
+* Gabriel
+
+Project Sponsor:
+* João Victor Machado
+* Nicholas Capone
+* Luis Henrique Soares
 
 
 # Solicitação de mudança 
