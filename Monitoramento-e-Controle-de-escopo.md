@@ -5,12 +5,6 @@ Project Managers:
 * Simão Gabriel
 * Gabriel Moraes
 
-Project Sponsor:
-* João Victor Machado
-* Nicholas Capone
-* Luis Henrique Soares
-
-
 # Solicitação de mudança 
 Até a data de 07/02/2022 não foi requerida nenhuma solicitação de mudança da parte do grupo de PSW.
 
