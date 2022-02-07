@@ -3,7 +3,7 @@ Project Managers:
 * Arthur Duarte
 * José Paulo Macedo
 * Simão Gabriel
-* Gabriel
+* Gabriel Moraes
 
 Project Sponsor:
 * João Victor Machado
