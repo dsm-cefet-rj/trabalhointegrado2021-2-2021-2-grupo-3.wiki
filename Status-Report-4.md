@@ -1,1 +1,1 @@
-s
+[[https://github.com/arthurdpcm/gerenciaCefet/blob/main/statusReport4.png|alt=statusReport4]]
