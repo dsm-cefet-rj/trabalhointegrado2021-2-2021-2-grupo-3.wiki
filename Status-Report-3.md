@@ -16,7 +16,7 @@ Comunicação
 * 17/02/2022 – A equipe de gerencia pergunta sobre a apresentação realizada pela equipe de PSW e se houve algum problema
 * 20/02/2022 – A equipe de PSW relata à equipe de gerencia o resultado da apresentação que foi feita por eles
 * 21/02/2022 – A equipe de gerencia solicita a participação da equipe de PSW em uma reunião entre as duas equipes na plataforma teams 
-#Comunicação pelo discord
+# Comunicação pelo discord
 * 30/11/2021- Canal no discord criado para que os membros de psw possam discutir sobre o trabalho assim como a primeira reunião feita.
 * 05/12/2021-Reunição sobre a tarefa da semana
 * 21/12/2021-Reunião sobre a tarefa da semana
